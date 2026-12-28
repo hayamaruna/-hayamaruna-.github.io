@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>安音モノ | 置き場（早まるな！）</title>
+  <title>置き場（早まるな！）</title>
   <style>
     body {
       max-width: 720px;
@@ -15,94 +15,83 @@
       background: #f6f7f9;
     }
 
-    .card {
-      margin: 20px 0;
-      padding: 20px;
-      background: #fff;
-      border-radius: 8px;
+    section {
+      margin: 28px 0;
     }
 
-    .profile-row {
+    section h2 {
+      margin: 0 0 8px;
+    }
+
+    .chara-grid {
       display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 24px;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin: 24px 0;
     }
 
-    .profile-info {
-      flex: 1;
-      min-width: 0;
-    }
-
-    .profile-info ul {
-      margin: 0;
-      padding-left: 1.2em;
-    }
-
-    .stand {
-      width: 260px;
-      max-width: 45%;
-      height: auto;
-      border-radius: 6px;
-      flex-shrink: 0;
-    }
-
-    @media (max-width: 560px) {
-      .profile-row {
-        flex-direction: column;
-      }
-
-      .stand {
-        width: 100%;
-        max-width: 100%;
-      }
-    }
-
-    audio {
-      width: 100%;
-      margin: 16px 0 12px;
-    }
-
-    .button {
-      display: inline-block;
-      padding: 10px 20px;
-      color: #fff;
-      background: #2f6feb;
+    .chara-link {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 120px;
+      color: inherit;
       text-decoration: none;
-      border-radius: 6px;
       font-weight: bold;
     }
 
-    .button:hover {
-      opacity: 0.85;
+    .chara-link:hover {
+      color: #2f6feb;
+    }
+
+    .icon {
+      width: 96px;
+      height: 96px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 2px solid #e5e7eb;
+      margin-bottom: 8px;
     }
   </style>
 </head>
 <body>
-  <p><a href="index.html">← トップに戻る</a></p>
+  <header>
+    <h1>置き場（早まるな！）</h1>
+    <p>UTAU音源・その他いろいろ置いてます。アイコンから各プロフィールへ。</p>
+  </header>
 
-  <main class="card">
-    <h1>安音モノ</h1>
+  <main>
+    <div class="chara-grid">
+      <a class="chara-link" href="chara-a.html">
+        <img src="icon-a.png" alt="安音モノ" class="icon">
+        <span>安音モノ</span>
+      </a>
 
-    <div class="profile-row">
-      <div class="profile-info">
-        <ul>
-          <li>性別：無性別</li>
-          <li>年齢・身長：若い・142cm</li>
-          <li>好きなもの：人間ぶっ殺し</li>
-          <li>収録内容：連続音 Ver.1.0　形式：ZIP</li>
-        </ul>
-      </div>
-      <img src="chara-a.png" alt="安音モノ立ち絵" class="stand">
+      <a class="chara-link" href="chara-b.html">
+        <img src="icon-b.png" alt="キャラクターB" class="icon">
+        <span>キャラクターB</span>
+      </a>
     </div>
 
-    <audio controls src="chara-a.wav"></audio>
+    <section>
+      <h2>UTAえないこともない</h2>
+      <p>ブラウザでUTAU音源を使える歌声合成ツール（0.17 alpha）。</p>
+      <p>
+        <a href="https://github.io">
+          https://github.io
+        </a>
+      </p>
+    </section>
 
-    <p>
-      <a class="button" href="https://github.com">
-        ダウンロード（ZIP）
-      </a>
-    </p>
+    <section>
+      <h2>利用規約（README 要約）</h2>
+      <ul>
+        <li>R-18・政治・宗教目的の利用：可</li>
+        <li>商用利用：可</li>
+        <li>再配布・自作発言：禁止</li>
+        <li>クレジット表記：音源名の記載をお願いします</li>
+      </ul>
+    </section>
   </main>
 </body>
 </html>
