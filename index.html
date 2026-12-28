@@ -22,6 +22,10 @@
       border-radius: 8px;
     }
 
+    .card h2 {
+      margin-top: 0;
+    }
+
     .chara-grid {
       display: flex;
       flex-wrap: wrap;
@@ -51,6 +55,26 @@
       border: 2px solid #e5e7eb;
       margin-bottom: 8px;
     }
+
+    .button {
+      display: inline-block;
+      padding: 10px 20px;
+      color: #fff;
+      background: #2f6feb;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+      margin-right: 8px;
+      margin-bottom: 8px;
+    }
+
+    .button:hover {
+      opacity: 0.85;
+    }
+
+    .button-sub {
+      background: #4b5563;
+    }
   </style>
 </head>
 <body>
@@ -67,10 +91,23 @@
       </a>
 
       <a class="chara-link" href="chara-b.html">
-        <img src="icon-b.png" alt="整備中" class="icon">
-        <span>整備中</span>
+        <img src="icon-b.png" alt="キャラクターB" class="icon">
+        <span>キャラクターB</span>
       </a>
     </div>
+
+    <section class="card">
+      <h2>UTAえないこともない</h2>
+      <p>ブラウザでUTAU音源を使える歌声合成ツール（0.17 alpha）。</p>
+      <p>
+        <a class="button" href="https://github.io">
+          ツールを開く
+        </a>
+        <a class="button button-sub" href="https://github.com/hayamaruna/utaenaikotomonai">
+          GitHub
+        </a>
+      </p>
+    </section>
 
     <section class="card">
       <h2>利用規約（README 要約）</h2>
