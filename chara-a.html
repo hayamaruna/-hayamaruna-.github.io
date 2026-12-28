@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>キャラクターA | 置き場（早まるな！）</title>
+  <title>安音モノ | 置き場（早まるな！）</title>
   <style>
     body {
       max-width: 720px;
@@ -22,15 +22,45 @@
       border-radius: 8px;
     }
 
+    .profile-row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .profile-info {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .profile-info ul {
+      margin: 0;
+      padding-left: 1.2em;
+    }
+
     .stand {
-      max-width: 100%;
+      width: 260px;
+      max-width: 45%;
       height: auto;
       border-radius: 6px;
+      flex-shrink: 0;
+    }
+
+    @media (max-width: 560px) {
+      .profile-row {
+        flex-direction: column;
+      }
+
+      .stand {
+        width: 100%;
+        max-width: 100%;
+      }
     }
 
     audio {
       width: 100%;
-      margin: 12px 0;
+      margin: 16px 0 12px;
     }
 
     .button {
@@ -53,14 +83,18 @@
 
   <main class="card">
     <h1>安音モノ</h1>
-    <img src="chara-a.png" alt="安音モノ立ち絵" class="stand">
 
-    <ul>
-      <li>性別：無性別</li>
-      <li>年齢・身長：若い・142cm</li>
-      <li>好きなもの：人間ぶっ殺し</li>
-      <li>収録内容：連続音 Ver.1.0　形式：ZIP</li>
-    </ul>
+    <div class="profile-row">
+      <div class="profile-info">
+        <ul>
+          <li>性別：無性別</li>
+          <li>年齢・身長：若い・142cm</li>
+          <li>好きなもの：人間ぶっ殺し</li>
+          <li>収録内容：連続音 Ver.1.0　形式：ZIP</li>
+        </ul>
+      </div>
+      <img src="chara-a.png" alt="安音モノ立ち絵" class="stand">
+    </div>
 
     <audio controls src="chara-a.mp3"></audio>
 
